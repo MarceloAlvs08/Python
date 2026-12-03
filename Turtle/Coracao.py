@@ -1,7 +1,7 @@
 
 import turtle as t
 
-t.color("purple")
+t.color("lightblue")
 t.begin_fill()
 t.left(140)
 t.forward(180)
